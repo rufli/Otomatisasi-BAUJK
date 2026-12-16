@@ -31,7 +31,7 @@ ASESOR_TAGS = {
     "nohp": "NOHP_ASESOR",
 }
 JUDUL_LIST_DOKUMEN = "LIST DOKUMEN UJI"
-PREFIX_NAMA_UMUM = ["i", "ni", "m.", "dr.", "drs.", "ir.", "prof.", "prof.dr.", "prof.dr.ir.", "muhammad", "muhamad", "mohammad", "mohamad"]
+PREFIX_NAMA_UMUM = ["i", "ni", "m.", "dr.", "drs.", "ir.", "prof.", "prof.dr.", "prof.dr.ir.", "muhammad", "muhamad", "mohammad", "mohamad", "mochammad", "made", "ahmad"]
 
 TEMPLATE_UMUM_BERPASANGAN = [
     "01. PERNYATAAN KERAHASIAAN.docx",
